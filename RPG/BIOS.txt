@@ -288,10 +288,10 @@ DIDNTMOVE
 
 ;проверка на переход в комнату
 SUB
-I
-109
 REG
 BGC
+I
+100
 CMP
 REG
 DIF
@@ -302,14 +302,9 @@ LIN
 DRAWCHARACTER
 
 ;нормализация комнаты
-ADD
-REG
-DIF
-I
-100
 MOV
 REG
-SUM
+BGC
 REG
 CMEM
 MOV
