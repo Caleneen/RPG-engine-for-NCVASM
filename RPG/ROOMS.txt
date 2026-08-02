@@ -2,3 +2,4 @@
 ROOMS\001.txt
 ROOMS\002.txt
 ROOMS\003.txt
+ROOMS\004.txt
